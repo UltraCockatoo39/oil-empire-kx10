@@ -1,4 +1,4 @@
-
+stealth Script for oil empire offers the most advanced oil empire Script, with instant win and anti-ban. Perfect for dominating any match.
 
 
 
